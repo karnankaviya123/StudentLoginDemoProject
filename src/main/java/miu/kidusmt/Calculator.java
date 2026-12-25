@@ -24,10 +24,10 @@ public class Calculator extends HttpServlet {
         PrintWriter out = resp.getWriter();
 
         out.println("<!DOCTYPE html>");
-        out.println("<html lang='en'>");
+        out.println("<html lang='nl'>");
         out.println("<head>");
         out.println("<meta charset='UTF-8'>");
-        out.println("<title>Simple Calculator</title>");
+        out.println("<title>Eenvoudige rekenmachine</title>");
         out.println("</head>");
         out.println("<body>");
 
